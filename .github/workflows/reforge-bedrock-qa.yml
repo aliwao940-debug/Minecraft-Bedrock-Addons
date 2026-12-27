@@ -1,0 +1,22 @@
+name: Reforge Bedrock runtime QA
+on:
+  push:
+    paths:
+      - 'Reforge/V2/**'
+      - '.github/workflows/reforge-bedrock-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bedrock:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract source and execute transaction tests
+        run: |
+          mkdir -p qa
+          unzip -q Reforge/V2/Reforge_V2_Source.zip -d qa
+          node qa/tests/engine.test.mjs
+      - name: Test on official Bedrock Dedicated Server
+        run: python3 -u qa/tests/test-bds.py
