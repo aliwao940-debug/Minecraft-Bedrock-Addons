@@ -8,27 +8,68 @@ permissions:
 jobs:
   boot:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
+    env:
+      ANDROID_HOME: ${{ runner.temp }}/reforge-sdk
+      ANDROID_SDK_ROOT: ${{ runner.temp }}/reforge-sdk
+      ANDROID_AVD_HOME: ${{ runner.temp }}/reforge-avd
     steps:
       - name: Check hardware acceleration
-        shell: bash
         run: |
           set -eu
           uname -m
           ls -l /dev/kvm
           sudo chmod 666 /dev/kvm
-      - name: Install official emulator and Play Store image
-        shell: bash
+      - name: Download verified official emulator and image
         run: |
           set -eu
-          sdkmanager --install 'platform-tools' 'emulator' 'system-images;android-34;google_apis_playstore;x86_64'
+          mkdir -p "$ANDROID_HOME/system-images/android-34/google_apis_playstore" "$ANDROID_AVD_HOME/ReforgeTest.avd"
+          cd "$RUNNER_TEMP"
+          curl -fL --retry 2 --connect-timeout 15 --max-time 180 -o emulator.zip https://dl.google.com/android/repository/emulator-linux_x64-16970787.zip
+          echo '5f7314368fc6c05c937f6991bb4106214dc389e7  emulator.zip' | sha1sum -c -
+          unzip -q emulator.zip -d "$ANDROID_HOME"
+          rm emulator.zip
+          curl -fL --retry 2 --connect-timeout 15 --max-time 240 -o android34.zip https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-34_r14.zip
+          echo '01d32617fd1937e540faf8731d70cf50e35af854  android34.zip' | sha1sum -c -
+          unzip -q android34.zip -d "$ANDROID_HOME/system-images/android-34/google_apis_playstore"
+          rm android34.zip
+          curl -fL --connect-timeout 15 --max-time 60 -o platform.zip https://dl.google.com/android/repository/platform-tools-latest-linux.zip
+          unzip -q platform.zip -d "$ANDROID_HOME"
+          rm platform.zip
           "$ANDROID_HOME/emulator/emulator" -accel-check
-          printf 'no\n' | avdmanager create avd -n reforge_test -k 'system-images;android-34;google_apis_playstore;x86_64' -f
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          cat > "$ANDROID_AVD_HOME/ReforgeTest.ini" <<EOF
+          avd.ini.encoding=UTF-8
+          path=$ANDROID_AVD_HOME/ReforgeTest.avd
+          target=android-34
+          EOF
+          cat > "$ANDROID_AVD_HOME/ReforgeTest.avd/config.ini" <<'EOF'
+          AvdId=ReforgeTest
+          avd.ini.displayname=Reforge Test Android 14
+          abi.type=x86_64
+          hw.cpu.arch=x86_64
+          hw.cpu.ncore=2
+          hw.ramSize=3072
+          hw.lcd.width=720
+          hw.lcd.height=1280
+          hw.lcd.density=240
+          hw.gpu.enabled=yes
+          hw.gpu.mode=swiftshader
+          hw.keyboard=yes
+          disk.dataPartition.size=4G
+          image.sysdir.1=system-images/android-34/google_apis_playstore/x86_64/
+          tag.display=Google Play
+          tag.id=google_apis_playstore
+          PlayStore.enabled=true
+          skin.dynamic=yes
+          skin.name=720x1280
+          skin.path=_no_skin
+          EOF
       - name: Boot Android with KVM
-        shell: bash
         run: |
           set -eu
-          "$ANDROID_HOME/emulator/emulator" -avd reforge_test -accel on -gpu swiftshader -no-window -no-audio -no-boot-anim -no-snapshot -cores 2 -memory 3072 > /tmp/reforge-emulator.log 2>&1 &
+          adb start-server
+          "$ANDROID_HOME/emulator/emulator" -avd ReforgeTest -accel on -gpu swiftshader -no-window -no-audio -no-boot-anim -no-snapshot -cores 2 -memory 3072 > /tmp/reforge-emulator.log 2>&1 &
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true; tail -40 /tmp/reforge-emulator.log' EXIT
           timeout 360 bash -c 'until [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r")" = 1 ]; do sleep 5; done'
