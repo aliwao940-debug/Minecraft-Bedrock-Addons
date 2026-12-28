@@ -1,0 +1,11 @@
+REFORGE V6 — Native item sprite UI
+Baseline: verified V5 source archive SHA256 83cab8bab6f73e7fa6b037bb46b75d539906e70883bd911584390d228be85814.
+Engine and catalog byte-identical to V5. 983 products, 1,720 recipes maintained; canonical credit identity and pack UUIDs preserved. Header/module/dependency versions bumped to 6.0.0.
+Verified official v1.26.70.3 sample tree has 1,466 referenced PNG paths (1,206/1,215 concrete recipe item identifiers mapped); known artwork uses installed textures only, no bundled Mojang textures or font overrides. Missing/ambiguous/custom icons maintain readable names, custom texture paths require installed cooperating resource pack.
+PASS V6 native form mock: diamond sword icon and consume 1; diamond icon and return 2; stick icon and return 1; real oak plank/log and ingot paths, damage-independent refund, queue and batch preview, icon-led selected products, tag picker including loaded modded ingredient, custom registration path and named unknown mod icon, read-only row tap, multi-page preview cannot confirm early; cancellation leaves inventory unchanged; legacy history retained. V3 credit completion, persistent pins and statistics, duplicate trigger coalescing and stale inventory regression passed.
+PASS 11,280 single, 12,288 multi, 9,216 queue deterministic credit scenarios = 32,784; byproducts, capacity, protection, rollback, stale changed slot, separate exact credits.
+PASS full 36-slot refund mock: 3 clones and 16 component reads.
+PASS JS syntax, official @minecraft/server and @minecraft/server-ui 2.0.0 declaration type checks, archive/nested CRC, JSON and pack dependency checks.
+NOT TESTED: actual Android/Minecraft UI rendering, Realm runtime, and physical-device/save-reload upgrade. Native API icons are resource texture button images, not inline body text or full 3D item renders. The screenshots, if shared, are source-based illustrations rather than live gameplay.
+Official API: https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server-ui/actionformdata?view=minecraft-bedrock-stable
+Official sample source: https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.3
