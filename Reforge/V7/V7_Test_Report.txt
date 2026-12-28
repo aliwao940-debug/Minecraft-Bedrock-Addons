@@ -1,0 +1,19 @@
+REFORGE V7 | Recycler Table — release test report
+Baseline: verified V6 source archive SHA-256
+2519f893a30c440d2c509269c48f6bafdb226ccf9013eb9892d39b57dd732acb
+Previous V6 add-on SHA-256
+4c8bcc33224e000367e68ff32dc6bc8f4b3f4c2aa987413c6c0600feb27df5c7
+
+V7 add-on SHA-256
+14b875d5acdf0c3d1641572c3f620f0756fb40d7de01abf469f40231dacdbbbe
+84,116 bytes
+
+PASS: table-only activation and duplicate interaction coalescing via mocked block component callback; the legacy handheld item sends a migration explanation without opening a UI or consuming inventory. Creative menu hidden and old craft replaced by shapeless legacy + crafting table -> table migration. Existing block identifier and full block collision are retained. Table requires the normal interaction action.
+PASS: one-tap held-stack route to explicit refund confirmation, exact batch direct review, named/enchanted warning, cancellation, queue reservations, safety panel, persistent toggle for accessibility labels, table-removal and distance guards.
+PASS: V4/V5/V6 UI regressions entered through native block component mock, including icon-led quantity and fallback labels, choice of tagged variants, partial recipe credits, multiple preview pages, inventory conflict and legacy history.
+PASS: 11,280 deterministic single-product credit scenarios + 12,288 multi-product + 9,216 queue = 32,784 simulations. Exact recipe identity separation, stale target detection, protected storage, rollback, full inventory, and nonstackable byproducts.
+PASS: representative full 36-slot refund still uses 3 clones and 16 component reads.
+PASS: engine.js SHA 9d0d18e7e78ee208a6df8436bbc2610d262e03a98fad8ec190454334c86fe6aa; catalog.js SHA 66950f23c3cadf2fb23573c690cce1b902f163233166fdc43f6437fc29c917e6; item_icons.js SHA 04ad285bf8599dd4491dbdf6a35657dc53aaf1aeaea05aeca1c245ddacd81415; all byte-identical to V6.
+PASS: 983 products, 1,720 catalog routes, 1,466 vanilla icon mappings retained. Previous pack UUIDs, credit key and player dynamic-property identifiers are unchanged.
+PASS: JavaScript syntax, TypeScript allowJs/checkJs (non-strict) against installed official stable @minecraft/server and server-ui 2.0.0 declarations; nested .mcpack CRC, JSON parse, manifest dependency UUID/version, PNG validation, original block identifier and crafting recipe, legacy migration recipe and removal of portable-item creation.
+LIMITATION: actual Minecraft client runtime, Android rendering, physical-device performance, and actual saved-world upgrade/reload remain NOT VERIFIED. Cloud emulator display and CLI connection could not complete; no live gameplay screenshot is claimed. Install on a disposable world first.
