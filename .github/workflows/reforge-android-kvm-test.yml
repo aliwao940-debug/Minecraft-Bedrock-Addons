@@ -17,12 +17,12 @@ jobs:
           uname -m
           ls -l /dev/kvm
           sudo chmod 666 /dev/kvm
-          "$ANDROID_HOME/emulator/emulator" -accel-check
-      - name: Install official Play Store image
+      - name: Install official emulator and Play Store image
         shell: bash
         run: |
           set -eu
-          sdkmanager --install 'system-images;android-34;google_apis_playstore;x86_64'
+          sdkmanager --install 'platform-tools' 'emulator' 'system-images;android-34;google_apis_playstore;x86_64'
+          "$ANDROID_HOME/emulator/emulator" -accel-check
           printf 'no\n' | avdmanager create avd -n reforge_test -k 'system-images;android-34;google_apis_playstore;x86_64' -f
       - name: Boot Android with KVM
         shell: bash
