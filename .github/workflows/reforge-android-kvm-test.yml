@@ -1,0 +1,42 @@
+name: Reforge Android KVM preflight
+on:
+  push:
+    branches: ["reforge/android-kvm-test"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Check hardware acceleration
+        shell: bash
+        run: |
+          set -eu
+          uname -m
+          ls -l /dev/kvm
+          sudo chmod 666 /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -accel-check
+      - name: Install official Play Store image
+        shell: bash
+        run: |
+          set -eu
+          sdkmanager --install 'system-images;android-34;google_apis_playstore;x86_64'
+          printf 'no\n' | avdmanager create avd -n reforge_test -k 'system-images;android-34;google_apis_playstore;x86_64' -f
+      - name: Boot Android with KVM
+        shell: bash
+        run: |
+          set -eu
+          "$ANDROID_HOME/emulator/emulator" -avd reforge_test -accel on -gpu swiftshader -no-window -no-audio -no-boot-anim -no-snapshot -cores 2 -memory 3072 > /tmp/reforge-emulator.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; tail -40 /tmp/reforge-emulator.log' EXIT
+          timeout 360 bash -c 'until [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r")" = 1 ]; do sleep 5; done'
+          adb devices -l
+          adb shell getprop ro.build.version.release
+          adb shell getprop ro.product.cpu.abilist
+          adb shell pm path com.android.vending
+          adb exec-out screencap -p > /tmp/reforge-android.png
+          file /tmp/reforge-android.png
+          test -s /tmp/reforge-android.png
+          echo 'Android boot and Play Store package verified. No Minecraft installed; this is emulator preflight only.'
