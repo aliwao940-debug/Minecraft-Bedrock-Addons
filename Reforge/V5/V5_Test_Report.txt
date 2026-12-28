@@ -1,0 +1,12 @@
+PASS: damage, stack batches, remainders, cake byproducts, full inventory, protected storage, custom ingredient, stale transaction, repeat prevention, and catalog invariants.
+PASS: cross-stack bulk, partial credits, exact completion, ledger write rollback, duplicate-slot rejection, modified-item detection.
+PASS full 36-slot refund: 3 clones, 16 component reads (V2 clones every occupied slot twice: 72).
+PASS 11280 deterministic credit scenarios, metadata conflicts, rollback and nonstackable byproducts.
+PASS 12288 multi-product credit combinations, cross-product aggregation, no refund-funded byproducts, protected source/duplicate rejection, overflow and atomic rollback.
+PASS 9216 advanced queue credit combinations; cross-route separation, previous-version key, duplicate/invalid state rejection, stale target and rollback.
+PASS mock game UI: duplicate activation coalesced, protected slot isolated, one-recipe shortcut, damage refund, confirmation conflict.
+PASS V4 mock UI: batch selection and refund, V3 saved-credit continuity, history, persistent category, encyclopedia preview.
+PASS V5 UI: configurable queue, saved-credit completion, combined stats, cancel/clear safety, persistent pins, dynamic ingredient search.
+PASS JavaScript syntax and API type checks
+PASS V4 exact catalog, pack UUID and module identities, 18 icons
+Reforge_V5.mcaddon 69782 5ecbc65c1b6519f05a52c823a5218b0d6f69ee623dcab69fb795e4038a7ca85f
