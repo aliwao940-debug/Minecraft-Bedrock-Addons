@@ -1,0 +1,10 @@
+Reforge 7.1 — release regression and source-rendered UI verification
+Baseline: V7 source ZIP b117de3b4f25dc1d8df7bbbbe4b662fc7ac04780b344e29097932823e44cf2bc.
+V7 release downloaded and hash verified: 14b875d5acdf0c3d1641572c3f620f0756fb40d7de01abf469f40231dacdbbbe.
+V7 test suite passed against exact extracted distributed pack. Review identified redundant zero-to-zero credit rows and singular quantity wording. V7.1 removes unchanged zero credits; existing partial or consumed credits remain visible. Dashboard and safety counts now use singular/plural correctly.
+V7.1 engine, catalog and item icon mapping byte-identical to V7; UUIDs, dynamic properties and exact credit keys preserved. BP/RP versions 7.1.0.
+PASS all 32,784 deterministic credit scenarios (11,280 single, 12,288 batch, 9,216 queue).
+PASS table-only entry, duplicate interactions, direct held slot, exact batch, stale inventory, table removed or distance, named/protected items, queue reservations, explicit cancellation, persistent settings, tag choice, history and pins. Added assertion: full diamond sword refund shows two diamond/one stick icon rows, no empty credit row. Existing partial-credit completion passed.
+PASS official v2.0.0 declaration checks, JS syntax, JSON/CRC/dependency checks.
+Test-harness pictures are deterministic renders of captured ActionFormData from extracted V7.1 release, using actual referenced texture files. These are NOT screenshots from Minecraft.
+NOT TESTED in actual Minecraft: Genymotion API authenticated successfully, but its required Android tunnel failed to connect through supported CLI; browser stream previously stalled on two profiles. Official dedicated server download returned HTTP 503. Temporary token revoked, no devices running; 57 minutes remain.
