@@ -1,0 +1,67 @@
+== tests/catalog-wide-v20.test.mjs
+PASS complete catalog scan: 1816 direct mock recipe transactions, 820 partial-credit cases, 1816 injected write failures, 2 protected storage routes, 0 capacity/byproduct rejections; 1818 total catalog routes.
+== tests/engine.test.mjs
+PASS: damage, stack batches, remainders, cake byproducts, full inventory, protected storage, custom ingredient, stale transaction, repeat prevention, and catalog invariants.
+PASS: cross-stack bulk, partial credits, exact completion, ledger write rollback, duplicate-slot rejection, modified-item detection.
+== tests/multi.test.mjs
+PASS 12288 multi-product credit combinations, cross-product aggregation, no refund-funded byproducts, protected source/duplicate rejection, overflow and atomic rollback.
+== tests/optimization.test.mjs
+PASS full 36-slot refund: 3 clones, 20 component reads (V2 clones every occupied slot twice: 72).
+PASS 11280 deterministic credit scenarios, metadata conflicts, rollback and nonstackable byproducts.
+== tests/queue.test.mjs
+PASS 9216 advanced queue credit combinations; cross-route separation, previous-version key, duplicate/invalid state rejection, stale target and rollback.
+== tests/transaction-v20.test.mjs
+PASS V20 transactional faults: mutate-then-throw, silently ignored write, credit compensation, rollback continuation, hidden stack variant, corrupted ledger, storage component.
+== tests/ui-flow.test.mjs
+PASS V20 four-action dashboard, direct visual inventory, damaged sword exact refund, cancellation, stale inventory and removed-table protection.
+PASS V20 search is part of inventory, token order independent, empty search/reset, page navigation.
+PASS V20 locked slot protection, quantity selection and protection vault reachable from simplified dashboard.
+PASS V20 recovery history, settings/crafting, and accessible four-action classic fallback.
+PASS V20 recipe search and saved credit entry remain accessible and read-only.
+PASS V20 non-equipment transactions: food, bricks, slime, furnace, wool, concrete, glass, templates, manual bed/rocket recovery and recipe guide access.
+PASS V20 capacity race, corrupt credits preserved, busy retry, 165 dashboard round trips, exact mixed wood recipe, and bowl category.
+PASS V20 disconnect during confirmation, reconnect with same identity, and concurrent custom recipe registration during ingredient search.
+== tests/v20-layout.test.mjs
+PASS V20 layout contract: 4 dashboard indices; 28 review splits + 21 shared footers; 16 responsive galleries, 3 grid variants; native modal and classic fallback; every texture and local UI reference exists.
+PASS V20 scope: 124 scoped native smooth-font labels; bold action/body/modal text, semantic color and markers; native modal values/submit contract; no global font replacement.
+PASS V20 glyph fallback: release uses graphic direction arrow, ASCII minus and status direction; no missing glyph on Noto Sans.
+PASS V20 69 gallery gate/count combinations and all 28 review splits; exact native indexes, one shared header and footer, no overlapping gated modes.
+PASS compact two-row layouts and fixed modal Apply/next/back bars outside scrolling content.
+PASS real-client repair contract: 639 explicitly indexed native buttons each inside their own collection_panel; 146 stretched backgrounds, no square-only surface.
+PASS V20 84 review variants, 55 explicit gallery footer variants and pack-owned card backgrounds; no missing native state texture variable.
+PASS V20 primary action and exactly three icon-led secondary cards; no 11-button dashboard fallback.
+PASS V20 accent border and refined dashboard sizes.
+PASS V20 21 inventory sidebar variants, exact indexed navigation, no overlaps, and equal-height large refund cards.
+PASS 21 encyclopedia cases reuse the same validated sidebar controls.
+PASS V20 explicit sidebar markers, invalid-count visible fallback and fresh native modal retry.
+== tests/v8-safety.test.mjs
+PASS V8 engine: blocked source, extra and merge slots, type locks, queue enforcement and no change on rejection.
+== tests/v9-fit.test.mjs
+PASS 1600 largest-fit results match exhaustive maximum search, including partial credits, blocked slots, secondary ingredients, and self-material edge cases.
+PASS fit bound prunes impossible quantities, stale target rejected, suggested batch leaves omitted slots unchanged.
+PASS 12,480 material-goal minimum-source comparisons.
+== tests/v9-index.test.mjs
+PASS eight-product mixed refund: 276 → 108 ItemStack.typeId reads (60.9% fewer), 24 clones unchanged; identical slot plan.
+PASS 1403 compatible successful plans and 597 matching rejection outcomes against V8.
+PASS common single-ingredient path: 11 → 10 identifier reads; lazy short-circuit preserved.
+PASS all 1042 catalog products and every concrete ingredient in Mojang registry.
+Station routes: {'Crafting': 1303, 'Stonecutter': 385, 'Furnace': 100, 'Water hardening': 16, 'Cartography': 2, 'Smithing': 12}
+PASS 1471 mapped sprite paths exist in official complete tree or pack; all JSON and PNG parse, pack identities and versions correct.
+body: 12.98:1
+navigation: 10.23:1
+primary: 9.21:1
+refund: 5.77:1
+refund-hover: 5.25:1
+cost: 4.75:1
+cost-hover: 4.62:1
+PASS key normal/hover palette contrast >= 4.5:1.
+PASS deterministic official source recompiles byte-identical catalog. All prior V19 routes retained; restored crimson-barrel and cobweb-string recipes.
+PASS stable Script API 2.0.0 declaration check (main and QA helper).
+Reforge_V20.mcaddon 113349 4cb36058145d352fd4c1109f460beffefd88744864d8a0f74bcd4fa4d3436532
+PASS QA world contains exact V20 pack bytes, independent helper and intact NBT header.
+4cb36058145d352fd4c1109f460beffefd88744864d8a0f74bcd4fa4d3436532  Reforge_V20.mcaddon
+70de26fe684f545197f0e852849d2375cfafc99f95ed7f7346d499752b4aca56  Reforge_V20_QA_World.mcworld
+05d6fc3ec100ff4a665c7f8f193a463d41362b54f2af8970af0a8010ad08a339  Reforge_BP/scripts/engine.js
+fb0473ceaba33a0fe28c475dca40596db3fa58a3ff9b5f5fce0788b0ea5035c4  Reforge_BP/scripts/fit.js
+bb6bbec162ba2880da185d780c4ebe5b98bd0d82530ca5ddd5cadae171436b58  Reforge_BP/scripts/catalog.js
+REAL RUNTIME NOT VERIFIED: Official Mojang Linux dedicated server download for 1.26.71.1 returned HTTP 503; the official link API independently confirmed that same URL. No client gameplay or Android UI test performed here.
