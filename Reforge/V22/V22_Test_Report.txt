@@ -1,0 +1,52 @@
+PASS complete catalog scan: 1816 direct mock recipe transactions, 820 partial-credit cases, 1816 injected write failures, 2 protected storage routes, 0 capacity/byproduct rejections; 1818 total catalog routes.
+PASS: damage, stack batches, remainders, cake byproducts, full inventory, protected storage, custom ingredient, stale transaction, repeat prevention, and catalog invariants.
+PASS: cross-stack bulk, partial credits, exact completion, ledger write rollback, duplicate-slot rejection, modified-item detection.
+PASS 12288 multi-product credit combinations, cross-product aggregation, no refund-funded byproducts, protected source/duplicate rejection, overflow and atomic rollback.
+PASS full 36-slot refund: 3 clones, 20 component reads (V2 clones every occupied slot twice: 72).
+PASS 11280 deterministic credit scenarios, metadata conflicts, rollback and nonstackable byproducts.
+PASS 9216 advanced queue credit combinations; cross-route separation, previous-version key, duplicate/invalid state rejection, stale target and rollback.
+PASS V20 transactional faults: mutate-then-throw, silently ignored write, credit compensation, rollback continuation, hidden stack variant, corrupted ledger, storage component.
+PASS V22 four-action dashboard, direct visual inventory, damaged sword exact refund, cancellation, stale inventory and removed-table protection.
+PASS V22 search is part of inventory, token order independent, empty search/reset, page navigation.
+PASS V22 locked slot protection, quantity selection and protection vault reachable from simplified dashboard.
+PASS V22 recovery history, settings/crafting, and accessible four-action classic fallback.
+PASS V22 recipe search and saved credit entry remain accessible and read-only.
+PASS V22 non-equipment transactions: food, bricks, slime, furnace, wool, concrete, glass, templates, manual bed/rocket recovery and recipe guide access.
+PASS V22 capacity race, corrupt credits preserved, busy retry, 165 dashboard round trips, exact mixed wood recipe, and bowl category.
+PASS V22 disconnect during confirmation, reconnect with same identity, and concurrent custom recipe registration during ingredient search.
+PASS V22 searchable original material selection, six-card protection paging, lock filter and unchanged original inventory.
+PASS V21 layout contract: 4 dashboard indices; 28 review splits + 21 shared footers; 16 responsive galleries, 3 grid variants; native modal and classic fallback; every texture and local UI reference exists.
+PASS V21 scope: 102 scoped native smooth-font labels; bold action/body/modal text, semantic color and markers; native modal values/submit contract; no global font replacement.
+PASS V21 glyph fallback: release uses graphic direction arrow, ASCII minus and status direction; no missing glyph on Noto Sans.
+PASS V21 69 gallery gate/count combinations and all 28 review splits; exact native indexes, one shared header and footer, no overlapping gated modes.
+PASS compact two-row layouts and fixed modal Apply/next/back bars outside scrolling content.
+PASS real-client repair contract: 562 explicitly indexed native buttons each inside their own collection_panel; 126 stretched backgrounds, no square-only surface.
+PASS V21 84 review variants, 55 explicit gallery footer variants and pack-owned card backgrounds; no missing native state texture variable.
+PASS V21 primary action and exactly three icon-led secondary cards; no 11-button dashboard fallback.
+PASS V21 accent border and refined dashboard sizes.
+PASS 63 sidebar combinations (inventory, recipes, protection), exact indexes, no overlaps; shared sidebar uses 70 controls vs 147.
+PASS V21 explicit sidebar markers, invalid-count visible fallback and fresh native modal retry.
+PASS V8 engine: blocked source, extra and merge slots, type locks, queue enforcement and no change on rejection.
+PASS 1600 largest-fit results match exhaustive maximum search, including partial credits, blocked slots, secondary ingredients, and self-material edge cases.
+PASS fit bound prunes impossible quantities, stale target rejected, suggested batch leaves omitted slots unchanged.
+PASS 12,480 material-goal minimum-source comparisons.
+PASS eight-product mixed refund: 276 → 108 ItemStack.typeId reads (60.9% fewer), 24 clones unchanged; identical slot plan.
+PASS 1403 compatible successful plans and 597 matching rejection outcomes against V8.
+PASS common single-ingredient path: 11 → 10 identifier reads; lazy short-circuit preserved.
+body: 13.21:1
+navigation: 10.74:1
+primary: 10.03:1
+refund: 5.48:1
+refund-hover: 4.98:1
+cost: 4.93:1
+cost-hover: 4.74:1
+PASS key normal/hover palette contrast >= 4.5:1.
+Byte-identical V21: Reforge_BP/scripts/engine.js 05d6fc3ec100ff4a665c7f8f193a463d41362b54f2af8970af0a8010ad08a339
+Byte-identical V21: Reforge_BP/scripts/fit.js fb0473ceaba33a0fe28c475dca40596db3fa58a3ff9b5f5fce0788b0ea5035c4
+Byte-identical V21: Reforge_BP/scripts/catalog.js bb6bbec162ba2880da185d780c4ebe5b98bd0d82530ca5ddd5cadae171436b58
+Byte-identical V21: Reforge_BP/scripts/item_icons.js 3caa969370d8a4fa83002c87540b6607e4f4df60dcf0827d58f2a40496dbe72c
+Byte-identical V21: Reforge_BP/scripts/workshop-forms.js d19a8a31347e90033c189723e0ab59459251fd88b31d50061464c0428762dde3
+PASS geometry, anchors, collection indexes, event mappings, title gates and texture references byte-equivalent structurally (excluding color and fixed labels).
+Reforge_V22.mcaddon 113947 2b05379df2ee82d79bd5ec95ef8bddb1ddc1c04619626a52ff7602cdb3f0386c
+PASS QA world contains exact V22 pack bytes, independent helper and intact NBT header.
+Runtime limitation: actual Minecraft client rendering is not verified. Preview is a reconstruction of captured native form mock data, actual pack geometry and original sample item sprites. No real gameplay screenshot is claimed.
