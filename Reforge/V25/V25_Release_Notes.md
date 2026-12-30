@@ -1,0 +1,7 @@
+# Reforge V25
+- Eliminated the second review renderer for each material count. Single-input comparisons use one native split layout; multi-input and continuation pages use the existing gallery, preserving signed quantities and exact action indexes. No split discriminator is sent for the review.
+- The default material preview uses only compact quantities and actual item sprites. Tapping a card still shows its full item name and details; optional item captions are abbreviated.
+- Successful recovery propagates a completion signal from the transaction through inventory and the table menu, closes the session, and leaves the player in the game. Cancel/rejected/stale transactions do not consume items. A new table interaction opens a fresh session. Works with both languages and Classic.
+- Retained V24 complete-batch protection, all 1,818 registered routes, Atelier theme, protection vault, recipe library, Settings & Language, pack UUIDs and existing saved credits.
+- UI source: 275,463 → 237,191 bytes; fixed indexed controls: 304 → 271. These are static measures, not actual gameplay FPS or latency.
+- Automated form and engine regression tests, exact archive checks and pinned API declaration checks passed. The Minecraft Android runtime is not available here; the included disposable QA world includes a damaged sword and an Acacia hanging sign sample for the user to confirm the actual client behavior.
