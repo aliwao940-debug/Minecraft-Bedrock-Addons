@@ -1,0 +1,31 @@
+Reforge V8 | automated validation (not real Minecraft gameplay)
+Node
+v24.24.0
+== tests/engine.test.mjs
+PASS: damage, stack batches, remainders, cake byproducts, full inventory, protected storage, custom ingredient, stale transaction, repeat prevention, and catalog invariants.
+PASS: cross-stack bulk, partial credits, exact completion, ledger write rollback, duplicate-slot rejection, modified-item detection.
+== tests/multi.test.mjs
+PASS 12288 multi-product credit combinations, cross-product aggregation, no refund-funded byproducts, protected source/duplicate rejection, overflow and atomic rollback.
+== tests/optimization.test.mjs
+PASS full 36-slot refund: 3 clones, 16 component reads (V2 clones every occupied slot twice: 72).
+PASS 11280 deterministic credit scenarios, metadata conflicts, rollback and nonstackable byproducts.
+== tests/queue.test.mjs
+PASS 9216 advanced queue credit combinations; cross-route separation, previous-version key, duplicate/invalid state rejection, stale target and rollback.
+== tests/ui-flow.test.mjs
+PASS mock game UI: duplicate activation coalesced, protected slot isolated, one-recipe shortcut, damage refund, confirmation conflict.
+PASS V4 mock UI: batch selection and refund, V3 saved-credit continuity, history, persistent category, encyclopedia preview.
+PASS V5 UI: configurable queue, saved-credit completion, combined stats, cancel/clear safety, persistent pins, dynamic ingredient search.
+PASS V6 icon UI: literal sprite/quantity rows, read-only inspection, no commit on cancel, mod icon registration and named fallback, tagged material picker, multi-page review safety, legacy history.
+PASS V7: table-only interaction, direct held stack and batch, named and protected safety, queue reservation, explicit cancel, table removed and distance interruption, accessible preference, retirement hint and safety panel.
+PASS V8 native-form mocks: protect all copies, hotbar exclusion, quantity preset, feedback preference, ingredient finder, read-only totals, and repeat/cancel history.
+PASS V8 category and pinned batch filtering, queue slot mode, quantity edit and reordering.
+PASS V8 single-item shortcut and recent recovered-material ledger.
+== tests/v8-safety.test.mjs
+PASS V8 engine: blocked source, extra and merge slots, type locks, queue enforcement and no change on rejection.
+== Official stable Script API declarations
+PASS @minecraft/server and @minecraft/server-ui 2.0.0 declaration checks
+Reforge_V8.mcaddon 90192 0ee5132c94bc1f64528824ae61624bd220be0956e9803bb7e53c7b3c5e457a81
+PASS QA world contains exact V8 pack bytes, independent helper and intact NBT header.
+0ee5132c94bc1f64528824ae61624bd220be0956e9803bb7e53c7b3c5e457a81  Reforge_V8.mcaddon
+3dcf2998b7fe67ba02e96e36b6efbac767d6a5df5810c47057116a47d7435d1a  Reforge_V8_QA_World.mcworld
+Runtime limitation: no genuine Minecraft engine run, client screenshots, or device FPS measurements.
