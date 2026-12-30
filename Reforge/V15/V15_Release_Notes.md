@@ -1,0 +1,7 @@
+# Reforge V15 – Visual recovery & inventory search
+The three V14 user-provided real Minecraft screenshots establish that the full-width panel, distinct buttons, real sword/diamond/stick sprites, correct signed quantities, and selection leading to the independent native confirm now render. They also reveal the missing-texture checkerboard on all native card faces.
+- Replace the inaccessible inherited transient state texture with the already packaged, explicitly stretched card color (`$rf_bg`). The working native collection bindings are kept intact.
+- Render transactions on one visual confirmation: input and recovery sprites with signed counts, cancel and recycle. Additional pagination actions only when required; redundant details and stock second confirmation are removed. Engine revalidation, table presence, inventory fingerprints, atomic commit, and protected slots remain unchanged.
+- Dashboard has a direct search action; the inventory has a fixed search/filter/paging/back strip and up to eight real item cards. Search matches item ID, display name and custom name using all entered words in any order; blank clears. Labels are short; unavailable or modified items retain status.
+- Classic mode remains available via crouching while interacting with the Recycler Table.
+- No change to recipe engine, catalog, data keys, pack UUIDs, or recovery amounts. V15 is not yet tested inside the Android client.

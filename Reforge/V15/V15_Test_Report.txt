@@ -1,0 +1,60 @@
+== tests/engine.test.mjs
+PASS: damage, stack batches, remainders, cake byproducts, full inventory, protected storage, custom ingredient, stale transaction, repeat prevention, and catalog invariants.
+PASS: cross-stack bulk, partial credits, exact completion, ledger write rollback, duplicate-slot rejection, modified-item detection.
+== tests/multi.test.mjs
+PASS 12288 multi-product credit combinations, cross-product aggregation, no refund-funded byproducts, protected source/duplicate rejection, overflow and atomic rollback.
+== tests/optimization.test.mjs
+PASS full 36-slot refund: 3 clones, 16 component reads (V2 clones every occupied slot twice: 72).
+PASS 11280 deterministic credit scenarios, metadata conflicts, rollback and nonstackable byproducts.
+== tests/queue.test.mjs
+PASS 9216 advanced queue credit combinations; cross-route separation, previous-version key, duplicate/invalid state rejection, stale target and rollback.
+== tests/ui-flow.test.mjs
+PASS mock game UI: duplicate activation coalesced, protected slot isolated, one-recipe shortcut, damage refund, confirmation conflict.
+PASS V4 mock UI: batch selection and refund, V3 saved-credit continuity, history, persistent category, encyclopedia preview.
+PASS V5 UI: configurable queue, saved-credit completion, combined stats, cancel/clear safety, persistent pins, dynamic ingredient search.
+PASS V6 icon UI: literal sprite/quantity rows, read-only inspection, no commit on cancel, mod icon registration and named fallback, tagged material picker, multi-page review safety, legacy history.
+PASS V7: table-only interaction, direct held stack and batch, named and protected safety, queue reservation, explicit cancel, table removed and distance interruption, accessible preference, retirement hint and safety panel.
+PASS V8 native-form mocks: protect all copies, hotbar exclusion, quantity preset, feedback preference, ingredient finder, read-only totals, and repeat/cancel history.
+PASS V8 category and pinned batch filtering, queue slot mode, quantity edit and reordering.
+PASS V8 single-item shortcut and recent recovered-material ledger.
+PASS V9 form flows: capacity reduction and cancellation, fitting batch visibly omits items, goal-driven minimum quantity.
+PASS V10 fallback: crouch interaction coalesces and opens classic form, settings layout toggle persists, cancellation preserves inventory.
+PASS V11 visual review and crafting guide: signed sprite quantities, correct slot indices, read-only guide, cancellation.
+PASS V13 real inventory form-flow mocks: page next/previous, footer navigation, exact unchanged inventory.
+PASS V15 one visual confirmation, exact signed icon counts, no duplicate stock screen, cancel and commit.
+PASS V15 dedicated inventory search, unordered multi-term matching, exact sprite grid, empty results, clearing, unchanged inventory.
+PASS V15 dashboard direct search replaces redundant close-table action.
+== tests/v15-layout.test.mjs
+PASS V15 layout contract: 11 dashboard indices; 28 review splits + 21 shared footers; 16 responsive galleries, 2 grid variants; native modal and classic fallback; every texture and local UI reference exists.
+PASS V15 scope: 99 scoped native smooth-font labels; bold action/body/modal text, semantic color and markers; native modal values/submit contract; no global font replacement.
+PASS V15 glyph fallback: release uses graphic direction arrow, ASCII minus and status direction; no missing glyph on Noto Sans.
+PASS V15 69 gallery gate/count combinations and all 28 review splits; exact native indexes, one shared header and footer, no overlapping gated modes.
+PASS compact two-row layouts and fixed modal Apply/next/back bars outside scrolling content.
+PASS real-client repair contract: 495 explicitly indexed native buttons each inside their own collection_panel; 125 stretched backgrounds, no square-only surface.
+PASS V15 84 review variants, 55 explicit gallery footer variants and pack-owned card backgrounds; no missing native state texture variable.
+== tests/v8-safety.test.mjs
+PASS V8 engine: blocked source, extra and merge slots, type locks, queue enforcement and no change on rejection.
+== tests/v9-fit.test.mjs
+PASS 1600 largest-fit results match exhaustive maximum search, including partial credits, blocked slots, secondary ingredients, and self-material edge cases.
+PASS fit bound prunes impossible quantities, stale target rejected, suggested batch leaves omitted slots unchanged.
+PASS 12,480 material-goal minimum-source comparisons.
+== tests/v9-index.test.mjs
+PASS eight-product mixed refund: 276 → 108 ItemStack.typeId reads (60.9% fewer), 24 clones unchanged; identical slot plan.
+PASS 1403 compatible successful plans and 597 matching rejection outcomes against V8.
+PASS common single-ingredient path: 11 → 10 identifier reads; lazy short-circuit preserved.
+body: 13.33:1
+navigation: 10.80:1
+primary: 8.32:1
+refund: 5.70:1
+refund-hover: 5.19:1
+cost: 4.63:1
+cost-hover: 4.51:1
+PASS key normal/hover palette contrast >= 4.5:1.
+Reforge_V15.mcaddon 107405 4c708904d5d26f2468fd430c48f21d5653378615e4db0527571e087a30772239
+PASS QA world contains exact V15 pack bytes, independent helper and intact NBT header.
+4c708904d5d26f2468fd430c48f21d5653378615e4db0527571e087a30772239  Reforge_V15.mcaddon
+e47607b13d8234a4822e087be7f264dda6c69661c27afb69933bae6c98d8f618  Reforge_V15_QA_World.mcworld
+fbbdb890a7ee4a20ec818d29cca8a6f3ebc7bf0d46cb56d96d46f5c56790a263  Reforge_BP/scripts/engine.js
+fb0473ceaba33a0fe28c475dca40596db3fa58a3ff9b5f5fce0788b0ea5035c4  Reforge_BP/scripts/fit.js
+V14 user screenshots confirmed geometry, indexes, actual item sprites/counts and recycle click; V15 fixes missing card surfaces and user-requested UI changes. V15 automated tests only; actual Android render/commit not yet verified.
+PASS official stable Script API declaration check.
