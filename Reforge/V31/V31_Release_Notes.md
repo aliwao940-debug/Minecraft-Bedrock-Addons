@@ -1,0 +1,19 @@
+# Reforge V31 — Direct Recycler Workbench
+
+This is a change in interaction, not a theme change. V30 colors, models, fonts, recipe catalog and transaction engine are retained byte-for-byte.
+
+## New interaction
+- Table interaction immediately displays recyclable inventory. No three-button dashboard in the ordinary workshop path.
+- Four permanent toolbar actions: Search, Clear, Recipes, Settings. Eight item tiles per page in a 4×2 grid. Dedicated bottom paging and Close table.
+- Search uses a native text-input popup, not live inline typing. Search and page selection remain intact when canceling an attempted recovery or visiting recipes/settings. Closing the table discards the snapshot.
+- Selecting an unambiguous single sword reaches the visual refund in one tap; Recycle commits, closes all forms, and returns to gameplay. Compared with V30, the opening-dashboard action is removed: two forms rather than three on the damaged-sword happy path.
+- Old native/classic dashboard remains only when Classic interface is explicitly selected. Sneak + empty selected slot still provides the recovery shortcut. Other add-ons' forms are not intentionally restyled.
+- A snapshot of eligible inventory is computed once at cold open. Query changes and pagination filter it; no more slot reads for those operations. Review cancellation and submenus invalidate it, catalog revision invalidates it, and selecting a displayed group revalidates actual source fingerprints and stack contents before configuration. Full preflight and commit revalidation remain in the existing engine. Inventory modified externally while search is open may display stale availability until the user selects, revisits a submenu or reopens; stale source selections are rejected, not consumed.
+- Empty/no-match view always retains the four toolbar buttons and close. All complete-batch, intrinsic storage/lock protections, old credits and cancellation remain.
+
+## Verification
+Mocked 36-slot sparse and full inventory cold opens: 36 getItem reads each, zero further reads on search/reset/page. Two native forms for single damaged sword versus three in V30; actual item transaction returns 2 diamonds + 1 stick. Selected stale inventory source rejected safely. Canceled confirmation returns to same query, no consumption; successful confirmation closes. 27 direct workspace title/count/footer combinations checked for exclusive gating, exact button indexes, and physically disjoint controls. New workbench model assets and palette are unchanged (1,449 identical V30 assets and engine files). Legacy UI route remains tested, Arabic immediate switch, Arabic search, recipe library and settings retained. Full prior regression suite plus official Script API 2.0.0 declaration checks passed.
+- More explicit fixed controls exist (418 versus 292 in the generated JSON) to provide reliable unique binding indexes; real client UI memory and latency are not established by the simulation. Existing memory budget remains 147,234,432 bytes RGBA texel estimate. No 4K/8K textures are loaded into the game pack.
+- Preview images are rendered from actual form payloads and pack geometry, not Minecraft captures. Test world contains exact pack bytes with separate QA fixture helper. Actual Android client runtime is pending.
+
+Research: https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server-ui/actionformdata?view=minecraft-bedrock-stable and https://learn.microsoft.com/en-us/minecraft/creator/documents/practices/improvingperformanceandresourceusage?view=minecraft-bedrock-stable. Stable action forms carry buttons and icon paths and return native selections. CustomForm's reactive input API is not used because documented ButtonOptions does not expose item icon paths. See V30 model masters separately; no need to regenerate them.
