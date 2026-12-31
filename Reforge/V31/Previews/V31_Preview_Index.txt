@@ -1,0 +1,15 @@
+Reforge V31 complete preview gallery
+V31_Recycler_Overview.jpg — Direct opening workspace, recovery confirmation.
+V31_Recyclable_Search.jpg — Recyclable inventory search and no matches.
+V31_Material_Preview.jpg — Confirmation and recipe details.
+V31_Language_Settings.jpg — Settings in English and Arabic.
+V31_Arabic_Workspace.jpg — English and Arabic workspace comparison.
+V31_06_Search_And_Library.jpg — Inventory search modal, recipe browser, recipe search modal and results.
+V31_07_Recovery_Choices.jpg — Original recipe selection, complete-batch quantity, original materials, material search.
+V31_08_Materials_And_Crafting.jpg — Ingredient results, quantity allocation, table crafting grid, recipe details.
+V31_09_Journal_And_Records.jpg — Journal, history, receipt, saved credits.
+V31_10_Language_And_Quantity.jpg — Language and quantity settings, Arabic search screens.
+V31_11_Safety_And_Classic.jpg — Changed inventory warning, invalid credit warning, optional native fallback.
+V31_12_Empty_States.jpg — Empty inventory, no matches, no credits and empty history.
+V31_13_Multiple_Materials_Arabic.jpg — Multiple material recovery, additional costs, Arabic confirmation and library.
+These are representative screens and states rendered from the exact published V31 source and captured mocked form payloads. Native text input, dropdown, slider and classic widgets are approximations; no Minecraft gameplay or runtime claim. Product names, recipes and warning messages change dynamically. No addon files were changed.
