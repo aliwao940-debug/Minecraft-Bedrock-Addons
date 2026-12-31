@@ -1,0 +1,106 @@
+[
+  {
+    "file": "Reforge_V33_4K_Models_Part_01_of_13.zip",
+    "count": 111,
+    "first": "minecraft:acacia_boat",
+    "last": "minecraft:blackstone_slab",
+    "bytes": 6674796,
+    "sha256": "44e467744cf7fbee40a0bfd5bc3b552dfa2a3c23cf43724eb933efaa61fac2a7"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_02_of_13.zip",
+    "count": 120,
+    "first": "minecraft:blackstone_stairs",
+    "last": "minecraft:chiseled_cinnabar",
+    "bytes": 6684808,
+    "sha256": "ef22d1a1016d3666658091e95bdb1618edfed742e2f48c9bb1cc68e5d612dfee"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_03_of_13.zip",
+    "count": 117,
+    "first": "minecraft:chiseled_copper",
+    "last": "minecraft:cut_red_sandstone_slab",
+    "bytes": 6678334,
+    "sha256": "27f1ebc290547ea91ea7147f5edc2f2efd0950f0d30563cd2349486e0db1d75e"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_04_of_13.zip",
+    "count": 102,
+    "first": "minecraft:cut_sandstone",
+    "last": "minecraft:dragon_breath",
+    "bytes": 6688528,
+    "sha256": "24ea963eb8377c479b3535e00f986f08041b732410dca8f53f2856a46580dfa8"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_05_of_13.zip",
+    "count": 141,
+    "first": "minecraft:dragon_egg",
+    "last": "minecraft:green_terracotta",
+    "bytes": 6599683,
+    "sha256": "793700b92f4f9bf50f78a5183a2b5c909feef4a248fa33dcced13f07c3224772"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_06_of_13.zip",
+    "count": 131,
+    "first": "minecraft:green_wool",
+    "last": "minecraft:light_gray_concrete",
+    "bytes": 6624127,
+    "sha256": "850bbdf9530ca66045defdfb7d7abb3bdc87d8cf46a267c77a31d05972bb3acf"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_07_of_13.zip",
+    "count": 100,
+    "first": "minecraft:light_gray_concrete_powder",
+    "last": "minecraft:muddy_mangrove_roots",
+    "bytes": 6691018,
+    "sha256": "c12be41ab04800bca749940952b9259b94db5356e5f9a3f63633b9825ef67162"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_08_of_13.zip",
+    "count": 116,
+    "first": "minecraft:mushroom_stem",
+    "last": "minecraft:pale_oak_log",
+    "bytes": 6659126,
+    "sha256": "1d4ec741895130ec4c4b5562c952ace99351f44aa2f30283ead2a146cbb41fd8"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_09_of_13.zip",
+    "count": 99,
+    "first": "minecraft:pale_oak_planks",
+    "last": "minecraft:poplar_slab",
+    "bytes": 6679666,
+    "sha256": "6dbf04afea9e537e98a5eb5194a171c855cf6d1842cf665484cbe4e3c8d69fdb"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_10_of_13.zip",
+    "count": 103,
+    "first": "minecraft:poplar_stairs",
+    "last": "minecraft:resin_brick_stairs",
+    "bytes": 6690396,
+    "sha256": "8fa0db5c81c91ee0c9f3c7f23e16017c01a6db689b66e8481e599f7958237a7b"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_11_of_13.zip",
+    "count": 120,
+    "first": "minecraft:resin_brick_wall",
+    "last": "minecraft:stripped_birch_wood",
+    "bytes": 6636942,
+    "sha256": "ba57818656daa4b7dd489c65ae36f245a6a9083c05dc59a32970dde8bf5ff181"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_12_of_13.zip",
+    "count": 111,
+    "first": "minecraft:stripped_cherry_log",
+    "last": "minecraft:waxed_exposed_copper_chest",
+    "bytes": 6679761,
+    "sha256": "85ec0e66833e2e222528ff47969d5bb0e2baf18c5d18d6bd1a70d49efcb74956"
+  },
+  {
+    "file": "Reforge_V33_4K_Models_Part_13_of_13.zip",
+    "count": 109,
+    "first": "minecraft:waxed_exposed_copper_door",
+    "last": "minecraft:zombie_head",
+    "bytes": 6567609,
+    "sha256": "bdc6ab0defee0d9e275ceedbb0a3e574cdfbc60c79a719eb721538b6f0f3e2f2"
+  }
+]
