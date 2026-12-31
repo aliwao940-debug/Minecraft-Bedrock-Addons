@@ -1,0 +1,56 @@
+PASS complete catalog scan: 1816 direct mock recipe transactions, 820 partial-credit cases, 1816 injected write failures, 2 protected storage routes, 0 capacity/byproduct rejections; 1818 total catalog routes.
+PASS 317460 complete-quantity comparisons across all catalog routes, plus 576 capacity/old-credit comparisons against exhaustive planning.
+PASS: damage, stack batches, remainders, cake byproducts, full inventory, protected storage, custom ingredient, stale transaction, repeat prevention, and catalog invariants.
+PASS: cross-stack bulk, partial credits, exact completion, ledger write rollback, duplicate-slot rejection, modified-item detection.
+PASS V24 English/Arabic selector; immediate switch both ways, player-local storage, Arabic inventory and ingredient search, exact sword refund, protection, native Classic fallback, signed values and unchanged identifiers.
+PASS paired English/Arabic fixed labels and exact eight-button preferences-grid indices.
+PASS 12288 multi-product credit combinations, cross-product aggregation, no refund-funded byproducts, protected source/duplicate rejection, overflow and atomic rollback.
+PASS full 36-slot refund: 3 clones, 20 component reads (V2 clones every occupied slot twice: 72).
+PASS 11280 deterministic credit scenarios, metadata conflicts, rollback and nonstackable byproducts.
+PASS 9216 advanced queue credit combinations; cross-route separation, previous-version key, duplicate/invalid state rejection, stale target and rollback.
+PASS V20 transactional faults: mutate-then-throw, silently ignored write, credit compensation, rollback continuation, hidden stack variant, corrupted ledger, storage component.
+PASS V29 three-action dashboard, direct visual inventory, damaged sword exact refund, cancellation, stale inventory and removed-table protection.
+PASS V29 search is part of inventory, token order independent, empty search/reset, page navigation.
+PASS V29 locked slot protection, quantity selection and retirement of legacy personal vault locks.
+PASS V29 recovery history, settings/crafting, and accessible three-action classic fallback.
+PASS V29 recipe search and saved credit entry remain accessible and read-only.
+PASS V29 non-equipment transactions: food, bricks, slime, furnace, wool, concrete, glass, templates, manual bed/rocket recovery and recipe guide access.
+PASS V29 capacity race, corrupt credits preserved, busy retry, 165 dashboard round trips, exact mixed wood recipe.
+PASS V29 disconnect during confirmation, reconnect with same identity, and concurrent custom recipe registration during ingredient search.
+PASS V29 searchable original material selection, unchanged original inventory.
+PASS V29 screenshot case: 2 diamonds cannot be consumed for a 9-item recipe; 10 and 19 leave 1; insufficient template untouched; old credit redeemed; dashboard opens with zero slot reads.
+PASS V29 Acacia hanging-sign preview has quantity-only cards; Cancel stays in inventory, successful recovery closes all forms, fresh interaction reopens cleanly.
+PASS V29 browse and search hide protected, uncraftable, unsafe storage and incomplete batches; old show-unavailable settings are ignored, split stacks remain eligible.
+PASS V29 secondary ingredient eligibility excludes honey block without four glass bottles.
+PASS V29 layout contract: 3 dashboard indices; 5 exclusive split layouts + 15 shared footers; 7 responsive galleries and native overflow fallback, 4 grid variants; native modal and classic fallback; every texture and local UI reference exists.
+PASS V29 scope: 49 scoped native smooth-font labels; bold action/body/modal text, semantic color and markers; native modal values/submit contract; no Latin font replacement.
+PASS V29 glyph fallback: release uses graphic direction arrow, ASCII minus and status direction; no missing glyph on Noto Sans.
+PASS V29 69 gallery gate/count combinations and all 28 review splits; exact native indexes, one shared header and footer, no overlapping gated modes.
+PASS compact two-row layouts and fixed modal Apply/next/back bars outside scrolling content.
+PASS real-client repair contract: 292 explicitly indexed native buttons each inside their own collection_panel; 83 stretched backgrounds, no square-only surface.
+PASS V29 84 review variants, 35 compact gallery footer variants and pack-owned card backgrounds; no missing native state texture variable.
+PASS V29 primary action and exactly two icon-led secondary cards; no 11-button dashboard fallback.
+PASS V29 accent border and refined dashboard sizes.
+PASS 63 sidebar combinations (inventory and recipes, synthetic mode matrix), exact indexes, no overlaps; all inventory sections use exact contiguous markers.
+PASS V29 explicit sidebar markers, invalid-count visible fallback and fresh native modal retry.
+PASS V29 real screenshot regression: ghost inventory coordinates identified; zero per-slot OR gates; all custom action form sections use a single positive, mode-specific contiguous marker.
+PASS V8 engine: blocked source, extra and merge slots, type locks, queue enforcement and no change on rejection.
+PASS 1600 largest-fit results match exhaustive maximum search, including partial credits, blocked slots, secondary ingredients, and self-material edge cases.
+PASS fit bound prunes impossible quantities, stale target rejected, suggested batch leaves omitted slots unchanged.
+PASS 12,480 material-goal minimum-source comparisons.
+PASS eight-product mixed refund: 276 → 108 ItemStack.typeId reads (60.9% fewer), 24 clones unchanged; identical slot plan.
+PASS 1403 compatible successful plans and 597 matching rejection outcomes against V8.
+PASS common single-ingredient path: 11 → 10 identifier reads; lazy short-circuit preserved.
+PASS 1469 projected/extruded model bindings; all unique PNGs 128x128 with visible alpha, distinct block/slab/item representations.
+body: 13.51:1
+navigation: 10.20:1
+primary: 7.92:1
+refund: 4.63:1
+refund-hover: 5.06:1
+cost: 4.81:1
+cost-hover: 4.52:1
+PASS key normal/hover palette contrast >= 4.5:1.
+PASS five Arabic-script smooth MTSDF atlas/fontdata pairs, finite advances, visible common and shaped letters, no Latin pages or clipped common glyph edges.
+PASS QA world contains exact V29 pack bytes, independent helper and intact NBT header.
+
+PASS official Script API 2.0.0 declaration type checks.
