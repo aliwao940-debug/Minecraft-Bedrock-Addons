@@ -1,0 +1,12 @@
+PASS 14 unique farm models + workbench, 1458 bounded textured cubes, placed/held model bindings, 15 matching 512 and 4096px renders and 15 textured Blender GLB meshes.
+Geometry, UV bounds and item_visual references verified; Android client appearance not runtime-tested.
+PASS 14 active farms, 56 staged rotations, 128 physical actuator/collection contracts, 616 paid starter spawns, 44 real power-block command tests, 20 seed-backed replants; no generated harvest outputs.
+Native redstone signal propagation, minecart collection, sheep/bee behavior, spawn rates and piston physics require actual Minecraft client test.
+PASS actual table interaction callback, supply selection, exact split survival payment, staged wheat block placement, paid cart initialization, real power triggers, seed-backed replants, pause/resume and legacy-free search.
+PASS 38 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 geometry, native smooth font and owned textures verified.
+PASS stable Bedrock Script API 2.0.0 typecheck
+PASS V4 blueprints, catalog, mechanical logic and transactions byte-identical.
+PASS all block definitions, loot tables, component references, texture maps, farm icons, manifest dependencies, scoped UI router, nested addon archive integrity.
+Farmwright_V5.mcaddon 3100837 cbef205a4d31312d197df0fed12a4e2785d48da469b0fef3c9efedd415dc61e4
+PASS combined disposable world contains byte-identical two production add-ons, independent QA starter, NBT header and both resource pack references.
+Actual Android geometry display and game mechanics are not runtime-tested.
