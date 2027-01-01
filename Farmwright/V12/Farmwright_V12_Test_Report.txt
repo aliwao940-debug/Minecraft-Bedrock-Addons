@@ -1,0 +1,12 @@
+Farmwright V12 - Integrated Machines validation
+Reference: user-provided Insta Farm V4.0 by EndXenoc (2021), inspected only; no files copied or redistributed.
+PASS 144 direct native template loads, 909496 block+state comparisons, 2428 paid actor mocks, five failure paths. One JS world write before the native load. No production callback.
+PASS independent NBT reader: 144 complete structure files, 7648 native piston block entities, 17856 paid initial items across four orientations, 46588 native collection paths reaching one chest per structure.
+PASS native table, paid checkout, one native placement per farm, native-only search and variant selection. No farm production tick callback; one read-only post-build check.
+PASS 36 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 geometry, native smooth font and owned textures verified.
+PASS 36 unique farm models + workbench, 32639 bounded textured cubes, placed/held model bindings, 37 matching 512 and 4096px renders and 37 textured Blender GLB meshes.
+Geometry, UV bounds and item_visual references verified; Android client appearance not runtime-tested.
+PASS 36 single structures: 8370 planting cells, 32 continuous villager fields, 2106 physically connected rail segments, 607 paid starter actors; substrate, orientation,  hopper catchment and output chest access checked.
+PASS independent standalone QA first-spawn: exact new demo dimensions, 36 distinct capsules, six native chests, exact cane recipe price, successful rejoin without duplicates; no Reforge.
+PASS stable @minecraft/server 2.0.0 TypeScript declaration checks, addon archive and complete manifest dependency closure in self-contained world.
+Actual Bedrock gameplay, redstone timing, mobile rendering, villager AI, item transport rates and production/hour are not verified.
