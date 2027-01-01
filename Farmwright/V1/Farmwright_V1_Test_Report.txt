@@ -1,0 +1,7 @@
+Farmwright V1 automated validation
+PASS 47 blueprints, 188 rotated builds, 224 real mature/source harvest scenarios, 47 build rollback injections; exact survival costs, blocked site, named item protection, full chest, failed storage write and dimension checks.
+PASS real Script API entry-point mocks: item use/coalescing, survival crafting, exact capsule debit, placement builds the selected farm, 4-point harvest cap, pause/resume and original chest storage.
+PASS official @minecraft/server and server-ui 2.0.0 declarations
+PASS all 96 block definitions, loot tables, component references, texture maps, farm icons, manifest dependencies, no global UI overrides, nested addon archive integrity.
+Farmwright_V1.mcaddon 791793 92daf44049eff2ad22c0bf9d11f3bb0581424dc0fd2940cd930f41f36b693ec7
+Minecraft client runtime NOT tested; preview artwork is source-rendered.
