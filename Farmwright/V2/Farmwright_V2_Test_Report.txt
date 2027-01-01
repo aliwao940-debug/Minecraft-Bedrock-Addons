@@ -1,0 +1,9 @@
+PASS 77 blueprints, 308 rotated builds, 292 real mature/source harvest scenarios, 77 build rollback injections; exact survival costs, blocked site, named item protection, full chest, failed storage write and dimension checks.
+PASS real Script API entry-point mocks: item use/coalescing, survival crafting, exact capsule debit, placement builds the selected farm, 4-point harvest cap, pause/resume and original chest storage.
+PASS direct gallery search, clear, collection/tier filters, empty results, cost paging, details, guide, native close.
+PASS 54 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 layouts and owned texture paths verified.
+PASS stable Script API 2.0.0 declarations
+PASS all block definitions, loot tables, component references, texture maps, farm icons, manifest dependencies, scoped UI router, nested addon archive integrity.
+Farmwright_V2.mcaddon 2873451 14d5f8f01e8776de15b388b12cc1094c38e2ee739e00139f55337e94fda6d7a4
+PASS disposable QA world with exact V2 packs, intact NBT, independent starter helper.
+Minecraft client runtime NOT verified; source previews only.
