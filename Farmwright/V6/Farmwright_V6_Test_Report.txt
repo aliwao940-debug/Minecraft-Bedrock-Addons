@@ -1,0 +1,14 @@
+PASS 28 active farms, 112 staged rotations, 456 physical actuator/collection contracts, 2216 paid starter spawns, 88 real power-block command tests, 40 seed-backed replants; no generated harvest outputs.
+PASS industrial backpressure, bank capacity and missing-shears gates, short pulse release and stale-release lease guards.
+Native redstone signal propagation, minecart collection, sheep/bee behavior, spawn rates and piston physics require actual Minecraft client test.
+PASS exact 68-stack industrial wheat purchase using backpack and double chest; missing collection bank does not block another bank.
+PASS actual table interaction callback, supply selection, exact split survival payment, staged wheat block placement, paid cart initialization, real six-tick pulses, seed-backed replants, industrial variant toggle, real multi-bank status and legacy-free search.
+PASS 47 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 geometry, native smooth font and owned textures verified.
+PASS 28 unique farm models + workbench, 4136 bounded textured cubes, placed/held model bindings, 29 matching 512 and 4096px renders and 29 textured Blender GLB meshes.
+Geometry, UV bounds and item_visual references verified; Android client appearance not runtime-tested.
+PASS stable Bedrock Script API 2.0.0 typecheck
+PASS all V5 deployment coordinates, recipe costs, crop targets and starter equipment unchanged.
+PASS all block definitions, loot tables, component references, texture maps, farm icons, manifest dependencies, scoped UI router, nested addon archive integrity.
+Farmwright_V6.mcaddon 5473632 fab99e51df172a140eafd1fb6e176fe213d5ec948edc71fd5d116bbd2ce2d72d
+PASS combined disposable world contains byte-identical two production add-ons, independent QA starter, NBT header and both resource pack references.
+Actual Minecraft client and vanilla redstone/loot behavior remain runtime-unverified.
