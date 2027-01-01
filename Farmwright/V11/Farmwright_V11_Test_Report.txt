@@ -1,0 +1,9 @@
+V11 Industrial Glass Facilities
+36 fresh native templates × four orientations = 144 complete native .mcstructure files.
+Every facility has exactly one ordinary chest. Independent NBT parse traces 47,592 hopper paths across all orientations to one output chest, excluding only real hopper-clock loops.
+144 mock loads; 1,401,180 block/state matches, 4,096 paid starter actor mocks, five failure-handling paths.
+Two production wings or stacked decks for 34 variants. Two iron variants use single isolated villages.
+36 UI layout variants; no bank/controller menu. Farm Crafter boolean default selection/collision with 3% geometry inset.
+Full-size model renders: 37 4096px masters, 512px in-game downsample; source-derived geometry and previews.
+All recipes fit inventory plus up to eight double supply chests.
+Live client/runtime not verified. Output throughput and selection-outline behavior require in-game confirmation. The preview images are rendered from source/model coordinates, not gameplay screenshots.
