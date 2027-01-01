@@ -1,0 +1,8 @@
+V9 post-V8 runtime feedback correction
+- Source code root cause located: piston facing mapping differs from hopper/dispenser. Comparator/repeater cardinal states refer from output to input; V8 reversed them.
+- V8 screenshots visibly show loose carts and wire drops. V9 removes all minecarts from cane, bamboo, pumpkin and melon, uses one cart per wheat field, and puts open fluid-stop gates across the mob drop shaft.
+- 26 active native designs; 104 rotated staged mock builds; 610 coordinate contracts; 1,308 starter entity mocks. Tests verify exactly correct direction numerics and rail/cart cohort counts. No production tick loops. One read-only audit scheduled after construction.
+- Integration: real JS UI callbacks using mock Script API, craft/placement/bank/search/size selection.
+- 47 layout variants, 27 real 3D model geometries, 4K master->512px image identity, GLB geometry and texture bindings.
+- Official stable Script API declarations checked.
+- Runtime status: NOT VERIFIED. Official server download returned HTTP 503 again. Automated source and mock tests cannot prove Bedrock block updates, cart acceleration, clock operation, mob behavior or production rates. Preview images are not in-game screenshots.
