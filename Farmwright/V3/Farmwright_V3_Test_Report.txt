@@ -1,0 +1,11 @@
+PASS 91 blueprints, 364 rotated builds, 364 real mature/source harvest scenarios, 91 build rollback injections; exact survival costs, blocked site, named item protection, full chest, failed storage write and dimension checks.
+PASS 56 staged rotated grand builds, 595120 yield points, 14 staged rollback injections, bulk chest craft and cross-container failure rollback, concurrent site edit preserved.
+PASS real Script API entry-point mocks: item use/coalescing, survival crafting, exact capsule debit, placement builds the selected farm, 4-point harvest cap, pause/resume and original chest storage.
+PASS direct gallery search, clear, collection/tier filters, empty results, cost paging, details, guide, native close.
+PASS actual mock form path: explicit stock linking, 40-stack grand capsule, stocked chest debit, staged place event, real controller registered.
+PASS 46 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 layouts and owned texture paths verified.
+PASS stable Bedrock Script API 2.0.0 typecheck
+PASS all block definitions, loot tables, component references, texture maps, farm icons, manifest dependencies, scoped UI router, nested addon archive integrity.
+Farmwright_V3.mcaddon 3229459 0ef62a2b299455afd2ccefbf582c0e8e647e20b3c1413a9cd2347499ae06c53b
+PASS combined disposable world contains byte-identical two production add-ons, independent QA starter, NBT header and both resource pack references.
+No actual Minecraft runtime test; all previews are source-generated.
