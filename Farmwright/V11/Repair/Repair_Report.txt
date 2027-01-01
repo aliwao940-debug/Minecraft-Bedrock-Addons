@@ -1,0 +1,4 @@
+Farmwright V11 standalone lab repair.
+Original failure reproduced in mocked Script API: unresolved reforge:station aborts setup before any edits.
+New independent world has both original Farmwright packs embedded byte-for-byte, no Reforge refs or dependency, a unique starter UUID and tag, vanilla crafting table instead of missing Reforge station, preflight for all eleven custom farm capsules and supplies, four supply chests, single native sugar cane demo.
+ZIP integrity, complete manifest dependency closure, block identifier checks, template existence and mock first-spawn/rejoin checks passed. Actual Bedrock client not tested. UI and production assets unchanged.
