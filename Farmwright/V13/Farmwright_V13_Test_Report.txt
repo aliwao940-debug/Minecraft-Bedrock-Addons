@@ -1,0 +1,12 @@
+Farmwright V13 native architecture and release validation
+PASS 184 forward native template loads, 1208504 block+state comparisons, 2632 paid actors, 9552 non-mutating preview points; 5 safe failure paths and isolated starter failure.
+PASS independent NBT reader: 184 complete structure files, 11048 native piston block entities, 20032 paid initial items across four orientations, 67864 native collection paths reaching one chest per structure.
+PASS 46 single structures: 9216 planting cells, 32 continuous villager fields, 2552 physically connected rail segments, 658 paid starter actors; substrate, orientation,  hopper catchment and output chest access checked.
+PASS table, paid checkout, centered forward placement, sneak survey, saved rotation, deduplicated touch, native-only search and variant selection. No production tick callback.
+PASS 36 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 geometry, native smooth font and owned textures verified.
+PASS 46 unique farm models + workbench, 48736 bounded textured cubes, placed/held model bindings, 47 matching 512 and 4096px renders and 47 textured Blender GLB meshes.
+Geometry, UV bounds and item_visual references verified; Android client appearance not runtime-tested.
+PASS independent standalone QA first-spawn: exact new demo dimensions, 46 distinct capsules, six native chests, exact cane recipe price, successful rejoin without duplicates; no Reforge.
+PASS stable Minecraft server 2.0.0 type declarations; full pack archive integrity and self-contained world manifest closure.
+Official Bedrock sample 1.26.70.3 actor events checked; original reference binary was inspected only, not redistributed.
+Actual Minecraft runtime, preview particle visibility, native redstone timing, AI, portals and production rates remain unverified.
