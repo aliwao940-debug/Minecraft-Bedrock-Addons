@@ -1,0 +1,11 @@
+PASS 91 blueprints, 364 rotated builds, 364 real mature/source harvest scenarios, 91 build rollback injections; exact survival costs, blocked site, named item protection, full chest, failed storage write and dimension checks.
+PASS 56 staged rotated grand builds, 595120 yield points, 14 staged rollback injections, bulk chest craft and cross-container failure rollback, concurrent site edit preserved.
+PASS 14 active farms, 56 staged rotations, 128 physical actuator/collection contracts, 616 paid starter spawns, 44 real power-block command tests, 20 seed-backed replants; no generated harvest outputs.
+Native redstone signal propagation, minecart collection, sheep/bee behavior, spawn rates and piston physics require actual Minecraft client test.
+PASS actual table interaction callback, supply selection, exact split survival payment, staged wheat block placement, paid cart initialization, real power triggers, seed-backed replants, pause/resume and legacy-free search.
+PASS 46 layout variants, exact indexed click bindings and no overlapping cards; all captured routes, shared Reforge V35 geometry, native smooth font and owned textures verified.
+PASS official stable Script API 2.0.0 typecheck
+PASS all block definitions, loot tables, component references, texture maps, farm icons, manifest dependencies, scoped UI router, nested addon archive integrity.
+Farmwright_V4.mcaddon 1278643 841dfb4b4a9c1cf3d2ef16bd2502596de51f5851fb162538450b6444a7e7f4fb
+PASS combined disposable world contains byte-identical two production add-ons, independent QA starter, NBT header and both resource pack references.
+Actual Minecraft client and native signal/loot behavior not verified; source-rendered previews only.
