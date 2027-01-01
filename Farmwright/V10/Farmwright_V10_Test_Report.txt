@@ -1,0 +1,11 @@
+Farmwright V10 native structure architecture
+104 native little-endian Bedrock templates; four orientations per 26 original designs.
+199,044 block/state comparisons across mock native structure loads.
+1,308 paid starter actor mocks; five failure modes verified.
+Initial real container stock embedded in NBT, no bank UI or active custom core.
+One world setter (deployment lock) followed by one native StructureManager.place operation.
+The obsolete staged construction functions and core/bank UI handlers are absent.
+Independent Python NBT parser checked format, full palettes, block counts, stock totals, coordinates, water tick tags and piston-arm entities.
+36 UI layout variants passed; exact smooth fonts and Reforge V35 router retained.
+Stable @minecraft/server 2.0.0 declarations passed.
+Actual Minecraft/Bedrock runtime not verified. Official 1.26.70.3 and 1.26.71.1 BDS downloads returned HTTP 503.
